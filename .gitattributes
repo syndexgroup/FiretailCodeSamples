@@ -1,0 +1,14 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Symlinks
+*.symlink filter=symlink
+
+# Set *.as files as ActionScript
+*.as   linguist-language=ActionScript
+
+# Binary files
+*.png  binary
+*.fla  binary
+*.swf  binary
+*.swc  binary
