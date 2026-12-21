@@ -4,13 +4,7 @@ These samples demonstrate common Firetail workflows with Python 3.8 or later.
 
 ## Setup
 
-Install the SDK from PyPI:
-
-```console
-python -m pip install firetail.py
-```
-
-If you downloaded a wheel from MySYNDEX, install that file instead:
+Install the wheel you downloaded from MySYNDEX:
 
 ```console
 python -m pip install path\to\wheel.whl
